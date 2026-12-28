@@ -1,0 +1,7 @@
+Translator usa:
+- Bergamot translator (@anylang/bergamot-wasm) e modelli Firefox Translations: Mozilla e consorzio Bergamot, MPL 2.0
+- pdf.js: Mozilla, Apache 2.0
+- pdf-lib, @pdf-lib/fontkit, tinyld, esbuild, Electron: MIT
+- Tesseract, tesseract.js e dati linguistici tessdata: Apache 2.0
+- JSZip: MIT o GPLv3
+- Caratteri Barlow e Liberation: SIL Open Font License 1.1
