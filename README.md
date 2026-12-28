@@ -2,7 +2,7 @@
 
 Traduce documenti Word, PowerPoint, Excel e PDF mantenendo la formattazione, direttamente nel browser.
 
-**Aprilo qui: https://br188.github.io/translator/**
+**Aprilo qui: https://br188.github.io/Translator/**
 
 - I documenti restano sul dispositivo: la traduzione avviene nel browser.
 - Ogni lingua si scarica una volta sola, poi funziona anche senza internet se si usa il file `index.html` salvato sul computer.
